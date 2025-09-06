@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "./components/navbar";
 import { v4 as uuidv4 } from "uuid";
-import Footer from "./components/footer";
+import Footer from "./components/Footer";
 import ColorTrail from "./components/ColorTrail";
 
 function App() {
